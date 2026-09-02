@@ -22,7 +22,7 @@ def main():
     network = Network()
     network.add(Layer(2 , 8, ReLU()))
     network.add(Layer(8, 1, Sigmoid()))
-    network.train(X ,y, epochs=10000, learning_rate=0.1)
+    network.train(X ,y, epochs=20000, learning_rate=0.1)
 
     print(np.round(network.forward(X), 3))
 
